@@ -23,35 +23,35 @@ English | [简体中文](./readme-zh-CN.md)
 
 WYSIWYG Editors that can be use without dependecy to other libraries or frameworks.
 
-* [Quill](https://github.com/slab/quill) ⭐ 47,383 | 🐛 663 | 🌐 TypeScript | 📅 2025-07-25 - A modern rich text editor built for compatibility and extensibility.
-* [tiptap](https://github.com/ueberdosis/tiptap) ⭐ 39,157 | 🐛 962 | 🌐 TypeScript | 📅 2026-11-27 - The headless editor framework for web artisans.
-* [Editor.js](https://github.com/codex-team/editor.js) ⭐ 32,014 | 🐛 706 | 🌐 TypeScript | 📅 2026-11-28 - A block-styled editor with clean JSON output.
-* [Trix](https://github.com/basecamp/trix) ⭐ 20,015 | 🐛 200 | 🌐 JavaScript | 📅 2026-11-28 - A rich text editor for everyday writing.
-* [Etherpad](https://github.com/ether/etherpad-lite) ⭐ 18,639 | 🐛 10 | 🌐 TypeScript | 📅 2026-11-28 - Etherpad: Really real-time collaborative document editing.
+* [Quill](https://github.com/slab/quill) ⭐ 47,380 | 🐛 663 | 🌐 TypeScript | 📅 2025-07-25 - A modern rich text editor built for compatibility and extensibility.
+* [tiptap](https://github.com/ueberdosis/tiptap) ⭐ 39,166 | 🐛 965 | 🌐 TypeScript | 📅 2026-11-28 - The headless editor framework for web artisans.
+* [Editor.js](https://github.com/codex-team/editor.js) ⭐ 32,012 | 🐛 711 | 🌐 TypeScript | 📅 2026-11-28 - A block-styled editor with clean JSON output.
+* [Trix](https://github.com/basecamp/trix) ⭐ 20,017 | 🐛 200 | 🌐 JavaScript | 📅 2026-11-28 - A rich text editor for everyday writing.
+* [Etherpad](https://github.com/ether/etherpad-lite) ⭐ 18,639 | 🐛 10 | 🌐 TypeScript | 📅 2026-11-29 - Etherpad: Really real-time collaborative document editing.
 * [wangEditor](https://github.com/wangeditor-team/wangEditor/blob/master/README-en.md) ⭐ 18,342 | 🐛 880 | 🌐 TypeScript | 📅 2024-10-11 - A lightweight rich text editor, friendly API and use extremely convenient. `💤 Inactive`
-* [TinyMCE](https://github.com/tinymce/tinymce) ⭐ 16,334 | 🐛 425 | 🌐 TypeScript | 📅 2026-11-25 - A JavaScript library for platform independent 'WYSIWYG' or rich text editing.
+* [TinyMCE](https://github.com/tinymce/tinymce) ⭐ 16,336 | 🐛 425 | 🌐 TypeScript | 📅 2026-11-25 - A JavaScript library for platform independent 'WYSIWYG' or rich text editing.
 * [Medium Editor](https://github.com/yabwe/medium-editor) ⭐ 16,094 | 🐛 356 | 🌐 JavaScript | 📅 2024-10-24 - Medium.com WYSIWYG editor clone. Uses contenteditable API to implement a rich text solution. `💤 Inactive`
-* [Milkdown](https://github.com/Milkdown/milkdown) ⭐ 12,100 | 🐛 33 | 🌐 TypeScript | 📅 2026-11-28 - Plugin driven WYSIWYG markdown editor framework.
-* [Pell](https://github.com/jaredreich/pell) ⭐ 12,039 | 🐛 0 | 🌐 JavaScript | 📅 2024-05-12 - The simplest and smallest (1kB) WYSIWYG text editor for web, with no dependencies. `💤 Inactive`
-* [CKEditor 5](https://github.com/ckeditor/ckeditor5) ⭐ 10,521 | 🐛 678 | 🌐 JavaScript | 📅 2026-11-27 - A set of ready to use rich text editors created with a powerful framework.
+* [Milkdown](https://github.com/Milkdown/milkdown) ⭐ 12,102 | 🐛 33 | 🌐 TypeScript | 📅 2026-11-29 - Plugin driven WYSIWYG markdown editor framework.
+* [Pell](https://github.com/jaredreich/pell) ⭐ 12,040 | 🐛 0 | 🌐 JavaScript | 📅 2024-05-12 - The simplest and smallest (1kB) WYSIWYG text editor for web, with no dependencies. `💤 Inactive`
+* [CKEditor 5](https://github.com/ckeditor/ckeditor5) ⭐ 10,521 | 🐛 675 | 🌐 JavaScript | 📅 2026-11-27 - A set of ready to use rich text editors created with a powerful framework.
 * [UEditor](https://github.com/fex-team/ueditor) ⚠️ Archived - UEditor is a WYSIWYG rich web editor developed by Baidu fex-team. It is lightweight, customizable, and user-oriented. `⛔ Deprecated`
 * [CKEditor 4](https://github.com/ckeditor/ckeditor4) ⭐ 5,822 | 🐛 1,184 | 🌐 Rich Text Format | 📅 2026-07-10 - Battle-tested WYSIWYG HTML editor. `💤 Inactive`
 * [Froala Editor](https://github.com/froala/wysiwyg-editor) ⭐ 5,393 | 🐛 435 | 🌐 CSS | 📅 2026-11-18 `$ Non-Free ⊘ Proprietary` - A beautifuly designed WYSIWYG Rich Text Editor based on HTML5.
 * [Squire](https://github.com/fastmail/Squire) ⭐ 4,928 | 🐛 58 | 🌐 TypeScript | 📅 2026-11-10 - An HTML5 rich text editor, which provides powerful cross-browser normalisation, whilst being supremely lightweight and flexible.
 * [Pen Editor](https://github.com/sofish/pen) ⭐ 4,788 | 🐛 65 | 🌐 JavaScript | 📅 2018-09-23 - Enjoy live editing (+markdown). `💤 Inactive`
 * [Medium.js](https://github.com/jakiestfu/Medium.js) ⭐ 4,372 | 🐛 79 | 🌐 JavaScript | 📅 2016-06-27 - A tiny JavaScript library for making contenteditable beautiful (Like Medium's editor). `💤 Inactive`
-* [Content Tools](https://github.com/GetmeUK/ContentTools) ⭐ 3,969 | 🐛 101 | 🌐 JavaScript | 📅 2022-11-05 - A JS library for building WYSIWYG editors for HTML content. `💤 Inactive`
+* [Content Tools](https://github.com/GetmeUK/ContentTools) ⭐ 3,970 | 🐛 101 | 🌐 JavaScript | 📅 2022-11-05 - A JS library for building WYSIWYG editors for HTML content. `💤 Inactive`
 * [Scribe](https://github.com/guardian/scribe) ⚠️ Archived - A rich text editor framework for the web platform, with patches for browser inconsistencies and sensible defaults. `⛔ Deprecated`
 * [wysihtml](https://github.com/Voog/wysihtml) ⭐ 3,341 | 🐛 180 | 🌐 JavaScript | 📅 2019-06-22 - Open source rich text editor for the modern web. `💤 Inactive`
 * [Aloha Editor](https://github.com/alohaeditor/Aloha-Editor) ⭐ 2,485 | 🐛 143 | 🌐 JavaScript | 📅 2026-11-24 - Aloha Editor is a JavaScript content editing library.
-* [SunEditor](https://github.com/JiHong88/SunEditor) ⭐ 2,044 | 🐛 5 | 🌐 JavaScript | 📅 2026-11-24 - Pure javascript based WYSIWYG html editor, with no dependencies.
+* [SunEditor](https://github.com/JiHong88/SunEditor) ⭐ 2,045 | 🐛 5 | 🌐 JavaScript | 📅 2026-11-24 - Pure javascript based WYSIWYG html editor, with no dependencies.
 * [Jodit](https://github.com/xdan/jodit) ⭐ 1,972 | 🐛 18 | 🌐 JavaScript | 📅 2026-11-28 - Rich HTML WYSIWYG Editor and FileBrowser. `💤 Inactive`
 * [Mobiledoc Kit](https://github.com/bustle/mobiledoc-kit) ⭐ 1,562 | 🐛 48 | 🌐 JavaScript | 📅 2026-01-16 - A toolkit for building WYSIWYG editors with Mobiledoc. `💤 Inactive`
 * [grande.js](https://github.com/mduvall/grande.js) ⭐ 1,297 | 🐛 25 | 🌐 JavaScript | 📅 2015-09-18 - It's a Medium at Starbucks. Pinky ring out. `💤 Inactive`
 * [SCEditor](https://github.com/samclarke/SCEditor) ⭐ 707 | 🐛 204 | 🌐 JavaScript | 📅 2026-11-16 - A lightweight WYSIWYG BBCode and XHTML editor.
 * [Domternal](https://github.com/domternal/domternal) ⭐ 234 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-19 - Lightweight, extensible rich text editor toolkit. Headless core with optional customizable toolbar and light & dark theme.
-* [g-editor](https://github.com/front/g-editor) ⭐ 198 | 🐛 11 | 🌐 JavaScript | 📅 2026-06-24 A minimalist version of [Wordpress Gutenberg's](https://github.com/Wordpress/gutenberg) ⭐ 11,800 | 🐛 5,853 | 🌐 TypeScript | 📅 2026-11-28 editor. Ideal for checking your custom blocks.
-* [web-component-designer](https://github.com/node-projects/web-component-designer) ⭐ 188 | 🐛 29 | 🌐 TypeScript | 📅 2026-11-24 - A WYSIWYG Designer for webcomponents as a webcomponent. Live Demo: [here](https://node-projects.github.io/web-component-designer-demo/index.html)
+* [g-editor](https://github.com/front/g-editor) ⭐ 198 | 🐛 11 | 🌐 JavaScript | 📅 2026-06-24 A minimalist version of [Wordpress Gutenberg's](https://github.com/Wordpress/gutenberg) ⭐ 11,801 | 🐛 5,845 | 🌐 TypeScript | 📅 2026-11-29 editor. Ideal for checking your custom blocks.
+* [web-component-designer](https://github.com/node-projects/web-component-designer) ⭐ 188 | 🐛 27 | 🌐 TypeScript | 📅 2026-11-29 - A WYSIWYG Designer for webcomponents as a webcomponent. Live Demo: [here](https://node-projects.github.io/web-component-designer-demo/index.html)
 * [Adiptal Studio](https://github.com/adiptal/studio) ⭐ 91 | 🐛 0 | 🌐 JavaScript | 📅 2026-08-19 - `Free` & Upgradable to `$ Non-Free` - Adiptal Studio is an iframe-based self-host Page Builder on JavaScript. With advanced features & custom elements, it gives designed responsive pages.
 * [Blok](https://github.com/JackUait/blok) ⭐ 57 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-26 - Headless block-based editor with clean JSON output and official React, Vue and Angular adapters.
 * [Draftly](https://github.com/NeuroNexul/draftly) ⭐ 57 | 🐛 1 | 🌐 TypeScript | 📅 2026-10-21 - A WYSIWYG Markdown editor that removes the barrier between writing and preview, while keeping the underlying Markdown accessible and editable. Being a Codemirror 6 Extension, this can be used with **any Framework**.
@@ -72,7 +72,7 @@ WYSIWYG Editors that can be use without dependecy to other libraries or framewor
 jQuery required editors
 
 * [Toast UI Editor](https://github.com/nhn/tui.editor) ⚠️ Archived - Markdown WYSIWYG Editor - Productive and Extensible. `💤 Inactive`
-* [Summernote](https://github.com/summernote/summernote) ⭐ 11,840 | 🐛 129 | 🌐 JavaScript | 📅 2026-11-27 - Super simple WYSIWYG editor.
+* [Summernote](https://github.com/summernote/summernote) ⭐ 11,841 | 🐛 129 | 🌐 JavaScript | 📅 2026-11-27 - Super simple WYSIWYG editor.
 * [simditor](https://github.com/mycolorway/simditor) ⭐ 4,993 | 🐛 32 | 🌐 JavaScript | 📅 2024-02-25 - An Easy and Fast WYSIWYG Editor. `💤 Inactive`
 * [Trumbowyg](https://github.com/Alex-D/Trumbowyg) ⭐ 4,145 | 🐛 121 | 🌐 JavaScript | 📅 2026-09-21 - A lightweight and amazing WYSIWYG JavaScript editor - 20kB only (8kB gzip). `💤 Inactive`
 * [Dante Editor](https://github.com/michelson/Dante) ⭐ 2,037 | 🐛 34 | 🌐 TypeScript | 📅 2026-08-23 - Just another Medium wysiwyg editor clone.
@@ -104,15 +104,15 @@ Editors for your Angular-based project.
 
 Editors for your React-based project.
 
-* [Slate JS](https://github.com/ianstormtaylor/slate) ⭐ 31,756 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-21 - A completely customizable framework.
-* [lexical](https://github.com/facebook/lexical) ⭐ 24,061 | 🐛 525 | 🌐 TypeScript | 📅 2026-11-28- An extensible text editor framework, successor to [Draft.js](https://github.com/facebook/draft-js) ⚠️ Archived by Meta.
+* [Slate JS](https://github.com/ianstormtaylor/slate) ⭐ 31,755 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-21 - A completely customizable framework.
+* [lexical](https://github.com/facebook/lexical) ⭐ 24,063 | 🐛 524 | 🌐 TypeScript | 📅 2026-11-29- An extensible text editor framework, successor to [Draft.js](https://github.com/facebook/draft-js) ⚠️ Archived by Meta.
 * [Draft.js](https://github.com/facebookarchive/draft-js) ⚠️ Archived - A JavaScript rich text editor framework, built for React and backed by an immutable model. `⛔ Deprecated`
-* [Plate](https://github.com/udecode/plate) ⭐ 16,725 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-28 - A rich-text editor based on slate.js powered by AI.Easily build a Notion-like editor.
-* [Puck](https://github.com/puckeditor/puck) ⭐ 13,779 | 🐛 198 | 🌐 TypeScript | 📅 2026-11-25 -  Embeddable visual editor for creating your own page builder.
-* [BlockNote](https://github.com/TypeCellOS/BlockNote) ⭐ 10,414 | 🐛 157 | 🌐 TypeScript | 📅 2026-11-27 - Block-based editor based on ProseMirror and TipTap, meant to be easier to set up and learn.
-* [Plasmic](https://github.com/plasmicapp/plasmic) ⭐ 7,186 | 🐛 45 | 🌐 TypeScript | 📅 2026-11-28 - A WYSIWYG visual builder that lets you drag and drop React components.
+* [Plate](https://github.com/udecode/plate) ⭐ 16,723 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-29 - A rich-text editor based on slate.js powered by AI.Easily build a Notion-like editor.
+* [Puck](https://github.com/puckeditor/puck) ⭐ 13,783 | 🐛 201 | 🌐 TypeScript | 📅 2026-11-25 -  Embeddable visual editor for creating your own page builder.
+* [BlockNote](https://github.com/TypeCellOS/BlockNote) ⭐ 10,417 | 🐛 157 | 🌐 TypeScript | 📅 2026-11-28 - Block-based editor based on ProseMirror and TipTap, meant to be easier to set up and learn.
+* [Plasmic](https://github.com/plasmicapp/plasmic) ⭐ 7,189 | 🐛 45 | 🌐 TypeScript | 📅 2026-11-28 - A WYSIWYG visual builder that lets you drag and drop React components.
 * [react-quill](https://github.com/zenoamaro/react-quill) ⭐ 6,995 | 🐛 433 | 🌐 JavaScript | 📅 2026-11-25 - A Quill component for React. `💤 Inactive`
-* [React Draft Wysiwyg](https://github.com/jpuri/react-draft-wysiwyg) ⭐ 6,447 | 🐛 750 | 🌐 JavaScript | 📅 2024-12-01 - A Wysiwyg editor build on top of React and DraftJS. `💤 Inactive`
+* [React Draft Wysiwyg](https://github.com/jpuri/react-draft-wysiwyg) ⭐ 6,446 | 🐛 750 | 🌐 JavaScript | 📅 2024-12-01 - A Wysiwyg editor build on top of React and DraftJS. `💤 Inactive`
 * [react-rte](https://github.com/sstur/react-rte) ⭐ 2,857 | 🐛 204 | 🌐 JavaScript | 📅 2023-05-17 - Pure React rich text "WYSISYG" editor based on draft-js. `💤 Inactive`
 * [Alloy Editor](https://github.com/liferay/alloy-editor/) ⭐ 1,407 | 🐛 96 | 🌐 JavaScript | 📅 2023-10-24 - WYSIWYG editor based on CKEditor with completely rewritten UI. `💤 Inactive`
 * [megadraft](https://github.com/globocom/megadraft) ⭐ 1,221 | 🐛 25 | 🌐 JavaScript | 📅 2025-11-13 - Megadraft is a Rich Text editor built on top of Facebook's Draft.JS featuring a nice default base of components and extensibility
@@ -158,7 +158,7 @@ Editors for your Vue-based project.
 
 Editors for your Ruby-based project.
 
-* [Mercury Editor](https://github.com/jejacks0n/mercury/) ⭐ 2,629 | 🐛 74 | 🌐 JavaScript | 📅 2026-10-07 - Mercury Editor: The Rails HTML5 WYSIWYG editor. `💤 Inactive`
+* [Mercury Editor](https://github.com/jejacks0n/mercury/) ⭐ 2,628 | 🐛 75 | 🌐 JavaScript | 📅 2026-10-07 - Mercury Editor: The Rails HTML5 WYSIWYG editor. `💤 Inactive`
 * [ckeditor](https://github.com/galetahub/ckeditor) ⭐ 2,223 | 🐛 16 | 🌐 Ruby | 📅 2025-01-23 - Ckeditor integration gem for rails. `💤 Inactive`
 * [bootsy](https://github.com/volmer/bootsy) ⚠️ Archived - A beautiful wysiwyg editor with image upload for Rails. `⛔ Deprecated`
 * [bootstrap-wysihtml5-rails](https://github.com/Nerian/bootstrap-wysihtml5-rails) ⭐ 429 | 🐛 5 | 🌐 Ruby | 📅 2024-08-05 - WYSIWYG editor for Bootstrap, integrated in Ruby on Rails assets pipeline. `💤 Inactive`
@@ -168,7 +168,7 @@ Editors for your Ruby-based project.
 
 WYSIWYG-alike editors
 
-* [GrapesJS](https://github.com/GrapesJS/grapesjs) ⭐ 26,440 | 🐛 29 | 🌐 TypeScript | 📅 2026-11-28 - An open-source, multi-purpose, Web Builder Framework.
+* [GrapesJS](https://github.com/GrapesJS/grapesjs) ⭐ 26,443 | 🐛 22 | 🌐 TypeScript | 📅 2026-11-29 - An open-source, multi-purpose, Web Builder Framework.
 * [Ory editor](https://github.com/react-page/react-page) ⭐ 9,525 | 🐛 11 | 🌐 TypeScript | 📅 2026-07-28 - Next-gen, highly customizable content editor for the browser - based on React and Redux. WYSIWYG on steroids. `💤 Inactive`
 * [prosemirror](https://github.com/ProseMirror/prosemirror) ⚠️ Archived - The ProseMirror WYSIWYM editor.
 * [Sir Trevor](https://github.com/madebymany/sir-trevor-js) ⭐ 4,476 | 🐛 47 | 🌐 JavaScript | 📅 2024-06-10 - Rich content editing entirely re-imagined for the web. `💤 Inactive`
@@ -201,4 +201,4 @@ To the extent possible under law, Jeferson Mari has waived all copyright (2026) 
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
